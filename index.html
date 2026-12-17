@@ -21,8 +21,11 @@
 </style>
 </head>
 <body>
-<!-- The clinic's intake form (Google Apps Script web app), shown full screen -->
+<!-- The clinic's intake form (Google Apps Script web app), shown full screen.
+     "credentialless" loads it without the browser's Google sign-ins, so a browser
+     signed in to several Google accounts doesn't get "Sorry, unable to open the file". -->
 <iframe
+  credentialless
   src="https://script.google.com/macros/s/AKfycbzlbdtBgo3R2ShkH90U_WrS9dXLYw9LkpTETrnGjLHeOh3lMCIRIRXR61lqlyY8uvVD/exec"
   title="Patient intake form"
   allow="clipboard-write"
